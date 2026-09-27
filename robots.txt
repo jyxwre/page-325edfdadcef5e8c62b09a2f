@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m.cqzwj.cn/sitemap.xml
